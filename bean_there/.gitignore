@@ -1,0 +1,18 @@
+# Ignore Python cache and virtual environments
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+
+# Ignore database files
+db.sqlite3
+
+# Ignore Django secret settings (if using environment variables)
+.env
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore migrations compiled files
+*/migrations/*.pyc
